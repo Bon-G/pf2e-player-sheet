@@ -1,0 +1,13 @@
+{
+  "id": "pf2e-player-sheet",
+  "title": "플레이어 시트",
+  "description": "영웅 점수, 커스텀 포인트, 아이템을 캐릭터가 아닌 플레이어 계정 단위로 관리합니다.",
+  "version": "3.3.0",
+  "compatibility": { "minimum": "14", "verified": "14" },
+  "relationships": {
+    "systems": [{ "id": "pf2e", "type": "system", "compatibility": { "minimum": "8.0.0" } }]
+  },
+  "esmodules": ["scripts/main.js"],
+  "styles": ["styles/wallet.css"],
+  "socket": true
+}
